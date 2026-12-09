@@ -1,0 +1,9 @@
+dist/
+node_modules/
+.vercel/
+.env
+.env.*
+!.env.example
+*.sqlite*
+traffic*.html
+traffic*.csv
